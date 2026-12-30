@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="Deep-Live-Cam 2026 logo" width="96"></p>
 <h1 align="center">Deep-Live-Cam 2026</h1>
 <p align="center">Real-time face swap and one-click video deepfake from a single image, with a webcam mode, many-faces mapping and ONNX models for CPU, CUDA, DirectML, CoreML and OpenVINO</p>
+<p align="center"><b>Deep-Live-Cam 2026 2.9 — free download for Windows 10 and Windows 11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-AGPL--3.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -139,6 +140,14 @@ The authors require consent from any real person whose face is used, clear label
 Both are frames extracted from the official media published in the project's GitHub repository: media/demo.gif, which shows the desktop window with the Keep fps, Keep audio, Keep frames, Many faces, Face Enhancer and NSFW checkboxes during a live swap, and media/live_show.gif, which shows the Live view during a performance.
 
 </details>
+
+<details>
+<summary>Where can I download Deep-Live-Cam 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Deep-Live-Cam 2026 2.9 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: deep live cam 2026 free download, deep live cam 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
