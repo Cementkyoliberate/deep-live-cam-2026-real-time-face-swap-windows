@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_deep-live-cam-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_deep-live-cam-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Deep-Live-Cam is an open-source Python application for real-time face swapping and one-click video deepfakes that needs only a single source photo. On 30 December 2026 the repository at github.com/hacksider/Deep-Live-Cam showed 103,273 stars and 14,969 forks, was created on 24 September 2023, last pushed on 27 December 2026 and carries the GNU Affero General Public License v3.0. The latest release is 2.9, published on 14 December 2026.
@@ -27,7 +27,7 @@ Under the hood the app runs ONNX models on onnxruntime: inswapper_128_fp16.onnx 
 ![Deep-Live-Cam Live view during a performance from the official live_show media, with the switched face rendered on the camera feed](screenshots/deep-live-cam-2026-1.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_deep-live-cam-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_deep-live-cam-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -154,7 +154,7 @@ Use the download button on this page — it opens the Deep-Live-Cam 2026 2.9 off
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_deep-live-cam-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_deep-live-cam-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
